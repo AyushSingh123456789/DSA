@@ -12,7 +12,7 @@
 #         duplicateValue.append(nums[i])
 #         i += 1
 # print(duplicateValue)
-#
+
 # nums = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
 nums = [1, 1]
 
@@ -36,3 +36,4 @@ def removeDuplicates(nums):
 
 
 print(removeDuplicates(nums))
+# Time complexity: O(n), Space Complexity: O(1)
